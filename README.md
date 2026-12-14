@@ -115,8 +115,8 @@ Seluruh skrip menggunakan **path relatif** dari root repositori tanpa ketergantu
 1. **Clone repositori:**
 
    ```
-   git clone <URL-Repositori-Tim>
-   cd praktikum03_EDA_NANA_RADIF_WEDA-main
+   git clone https://github.com/RadifHibatillah/praktikum03_EDA_NANA_RADIF_WEDA.git
+   cd praktikum03_EDA_NANA_RADIF_WEDA
    
    ```
 
