@@ -148,16 +148,6 @@ Seluruh skrip menggunakan **path relatif** dari root repositori tanpa ketergantu
 
    * Arahkan node `CSV Reader` ke berkas `data/raw/dataset.csv` pada repositori lokal, lalu klik **Execute All (`Shift + F7`)**.
 
-5. **Standar Tag Git & Pengumpulan LMS per Milestone:**
-   Setiap milestone ditandai dengan tag Git (`m1`, `m2`, `m3`, `m4`, `m5`) sebelum tenggat dan diunggah oleh koordinator ke LMS dengan pola nama `M<kode>_Kelompok1_0110225021.zip`:
-
-   ```
-   git add -A
-   git commit -m "M5: analisis lanjutan, laporan akhir, dan kelengkapan repositori"
-   git tag -a m5 -m "Pengumpulan M5"
-   git push origin main --tags
-   
-   ```
 
 ## 7. Tim, Rotasi Peran, & Kebijakan Kontribusi
 
