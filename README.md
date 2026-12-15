@@ -126,7 +126,7 @@ Seluruh skrip menggunakan **path relatif** dari root repositori tanpa ketergantu
    python -m venv venv
    source venv/bin/activate        # Linux / macOS
    venv\Scripts\activate           # Windows
-   pip install -r requirements.txt
+   pip install -r requirement.txt
    
    ```
 
